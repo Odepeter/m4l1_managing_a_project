@@ -1,13 +1,15 @@
 Crimson
 Orange
-Green
+Blue
 Cyan
 Yellow
+Charcoal
 Ivory
 Khaki
 Coral
+Fuchsia
 Silver
 Fuchsia
-Gray
+Purple
 Brown
 Red
